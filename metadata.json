@@ -1,0 +1,5 @@
+{
+  "name": "AutoBOM Edition v2.0",
+  "description": "An intelligent electrical panel Bill of Materials generator that automatically selects components based on engineering rules and a master database.",
+  "requestFramePermissions": []
+}
